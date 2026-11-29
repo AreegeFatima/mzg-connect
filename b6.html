@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Crochet Masterpiece | Handcrafted with Love, Made to Last</title>
+  <meta name="description" content="Discover beautiful handmade crochet creations by Crochet Masterpiece. Handcrafted with love, made to last. 24/7 Service Available." />
+
+  <!-- Google Fonts: Cormorant Garamond (Elegant Serif) & Plus Jakarta Sans (Clean Modern Sans) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome for Clean Icons (WhatsApp, Socials, Fullscreen, UI) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="b6.css" />
+</head>
+<body>
+
+  <!-- ==================== STICKY NAVIGATION BAR ==================== -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-container">
+
+      <!-- Left: Back Button + Brand Logo -->
+      <div class="nav-left">
+        <a href="index.html" class="back-btn" id="backBtn" aria-label="Go back to main page">
+          <i class="fa-solid fa-arrow-left"></i>
+          <span>Back</span>
+        </a>
+        <a href="#home" class="brand-logo" aria-label="Crochet Masterpiece Home">
+          <img src="logob6.jpeg" alt="Crochet Masterpiece Logo" />
+          <span class="brand-name-nav">Crochet Masterpiece</span>
+        </a>
+      </div>
+
+      <!-- Right: Navigation Menu (Right-Aligned) + WhatsApp CTA + Mobile Hamburger -->
+      <div class="nav-right">
+        <nav class="nav-menu" id="navMenu" aria-label="Primary Navigation">
+          <ul class="nav-list">
+            <li><a href="#home" class="nav-link active">Home</a></li>
+            <li><a href="#about" class="nav-link">About</a></li>
+            <li><a href="#collection" class="nav-link">Collection</a></li>
+            <li><a href="#flyer-video" class="nav-link">Flyer &amp; Video</a></li>
+            <li><a href="#order" class="nav-link">Order Now</a></li>
+          </ul>
+        </nav>
+
+        <a href="https://wa.me/923159202186" target="_blank" rel="noopener noreferrer" class="btn-whatsapp-nav" aria-label="Chat on WhatsApp 03159202186">
+          <i class="fa-brands fa-whatsapp"></i>
+          <span>WhatsApp</span>
+        </a>
+
+        <button class="hamburger" id="hamburger" aria-label="Toggle Menu" aria-expanded="false">
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </button>
+      </div>
+
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ==================== HERO SECTION ==================== -->
+    <section class="hero section-padding" id="home">
+      <div class="yarn-bg-accent" aria-hidden="true"></div>
+      <div class="container hero-grid">
+
+        <!-- Left Side: Text & CTAs -->
+        <div class="hero-content reveal">
+          <div class="service-badge">
+            <span class="pulse-dot"></span>
+            <span>24/7 SERVICE AVAILABLE</span>
+          </div>
+
+          <p class="hero-eyebrow">CROCHET MASTERPIECE</p>
+          <h1 class="hero-title">Handcrafted with Love, Made to Last</h1>
+          <p class="hero-subtitle">
+            Discover beautiful handmade crochet creations, carefully crafted with creativity, patience and attention to detail.
+          </p>
+
+          <div class="hero-buttons">
+            <a href="#order" class="btn btn-primary">
+              <span>ORDER NOW</span>
+              <i class="fa-solid fa-arrow-right"></i>
+            </a>
+            <a href="#collection" class="btn btn-secondary">
+              <span>EXPLORE COLLECTION</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Right Side: Hero Promotional Post (postb6.jpg) + Full Screen Option -->
+        <div class="hero-media reveal">
+          <div class="hero-image-frame floating-anim">
+            <img src="postb6.jpg" alt="Crochet Masterpiece Promotional Showcase" class="hero-post-img" id="heroPostImg" />
+            <button type="button" class="fullscreen-badge-btn" id="heroFullscreenBtn" data-fullscreen-src="postb6.jpg" data-fullscreen-caption="Crochet Masterpiece Promotional Post" aria-label="View promotional post in full screen">
+              <i class="fa-solid fa-expand"></i>
+              <span>Full Screen</span>
+            </button>
+            <div class="stitch-corner top-left" aria-hidden="true"></div>
+            <div class="stitch-corner bottom-right" aria-hidden="true"></div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ==================== ABOUT SECTION ==================== -->
+    <section class="about section-padding" id="about">
+      <div class="container">
+        <div class="section-header text-center reveal">
+          <span class="section-tag">Our Craft & Passion</span>
+          <h2 class="section-title">About Crochet Masterpiece</h2>
+          <div class="yarn-divider" aria-hidden="true"><span></span></div>
+        </div>
+
+        <div class="about-story text-center reveal">
+          <p class="about-lead">
+            Crochet Masterpiece is a handmade crochet business dedicated to creating beautiful, unique and carefully crafted crochet pieces. Every creation is made with patience, creativity and attention to detail.
+          </p>
+          <p class="about-secondary">
+            From thoughtful gifts to beautiful personal pieces, we create handmade crochet designs made especially for you.
+          </p>
+        </div>
+
+        <!-- 4 Feature Cards -->
+        <div class="features-grid">
+          <article class="feature-card reveal">
+            <div class="feature-icon">
+              <i class="fa-solid fa-hand-holding-heart"></i>
+            </div>
+            <h3>100% Handmade</h3>
+            <p>Carefully crafted by hand.</p>
+          </article>
+
+          <article class="feature-card reveal">
+            <div class="feature-icon">
+              <i class="fa-solid fa-wand-magic-sparkles"></i>
+            </div>
+            <h3>Unique Designs</h3>
+            <p>Creative crochet pieces with a personal touch.</p>
+          </article>
+
+          <article class="feature-card reveal">
+            <div class="feature-icon">
+              <i class="fa-solid fa-gift"></i>
+            </div>
+            <h3>Custom Orders</h3>
+            <p>Special creations made according to your requirements.</p>
+          </article>
+
+          <article class="feature-card reveal">
+            <div class="feature-icon">
+              <i class="fa-regular fa-clock"></i>
+            </div>
+            <h3>24/7 Service</h3>
+            <p>Contact us anytime for orders and inquiries.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== COLLECTION SECTION ==================== -->
+    <section class="collection section-padding" id="collection">
+      <div class="container">
+        <div class="section-header text-center reveal">
+          <span class="section-tag">Artisan Gallery</span>
+          <h2 class="section-title">Our Collection</h2>
+          <p class="section-subtitle">Explore our handmade crochet creations</p>
+          <div class="yarn-divider" aria-hidden="true"><span></span></div>
+        </div>
+
+        <!-- 4-Card Responsive Gallery -->
+        <div class="collection-grid">
+
+          <!-- Item 1: 10.jpeg -->
+          <div class="collection-card reveal" data-lightbox-src="10.jpeg" data-lightbox-caption="Handmade Creation — Crochet Masterpiece">
+            <div class="collection-img-wrapper">
+              <img src="10.jpeg" alt="Handmade Crochet Creation 1" loading="lazy" />
+              <div class="collection-overlay">
+                <span class="zoom-icon"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+              </div>
+            </div>
+            <div class="collection-info">
+              <span class="collection-badge">Handmade Creation</span>
+              <span class="view-prompt">Click to view</span>
+            </div>
+          </div>
+
+          <!-- Item 2: 11.jpeg -->
+          <div class="collection-card reveal" data-lightbox-src="11.jpeg" data-lightbox-caption="Handmade Creation — Crochet Masterpiece">
+            <div class="collection-img-wrapper">
+              <img src="11.jpeg" alt="Handmade Crochet Creation 2" loading="lazy" />
+              <div class="collection-overlay">
+                <span class="zoom-icon"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+              </div>
+            </div>
+            <div class="collection-info">
+              <span class="collection-badge">Handmade Creation</span>
+              <span class="view-prompt">Click to view</span>
+            </div>
+          </div>
+
+          <!-- Item 3: 12.jpeg -->
+          <div class="collection-card reveal" data-lightbox-src="12.jpeg" data-lightbox-caption="Handmade Creation — Crochet Masterpiece">
+            <div class="collection-img-wrapper">
+              <img src="12.jpeg" alt="Handmade Crochet Creation 3" loading="lazy" />
+              <div class="collection-overlay">
+                <span class="zoom-icon"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+              </div>
+            </div>
+            <div class="collection-info">
+              <span class="collection-badge">Handmade Creation</span>
+              <span class="view-prompt">Click to view</span>
+            </div>
+          </div>
+
+          <!-- Item 4: 13.jpg -->
+          <div class="collection-card reveal" data-lightbox-src="13.jpg" data-lightbox-caption="Handmade Creation — Crochet Masterpiece">
+            <div class="collection-img-wrapper">
+              <img src="13.jpg" alt="Handmade Crochet Creation 4" loading="lazy" />
+              <div class="collection-overlay">
+                <span class="zoom-icon"><i class="fa-solid fa-magnifying-glass-plus"></i></span>
+              </div>
+            </div>
+            <div class="collection-info">
+              <span class="collection-badge">Handmade Creation</span>
+              <span class="view-prompt">Click to view</span>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== FLYER & VIDEO SECTION (SAME ROW) ==================== -->
+    <section class="media-showcase-section section-padding" id="flyer-video">
+      <div class="container">
+        <div class="section-header text-center reveal">
+          <span class="section-tag">Flyer &amp; Behind The Stitches</span>
+          <h2 class="section-title">Flyer &amp; Video</h2>
+          <p class="section-subtitle">Explore our promotional flyer and watch our handmade crochet story in full screen.</p>
+          <div class="yarn-divider" aria-hidden="true"><span></span></div>
+        </div>
+
+        <div class="flyer-video-row">
+
+          <!-- Left Column: Flyer Card (flyerb6.jpg) -->
+          <div class="showcase-card reveal" id="flyer">
+            <div class="showcase-card-header">
+              <span class="showcase-label"><i class="fa-solid fa-scroll"></i> Our Flyer</span>
+              <button type="button" class="btn-outline-sm" id="viewFlyerBtn" data-fullscreen-src="flyerb6.jpg" data-fullscreen-caption="Crochet Masterpiece Promotional Flyer">
+                <i class="fa-solid fa-expand"></i>
+                <span>Full Screen</span>
+              </button>
+            </div>
+
+            <div class="flyer-image-box" data-lightbox-src="flyerb6.jpg" data-lightbox-caption="Crochet Masterpiece Promotional Flyer">
+              <img src="flyerb6.jpg" alt="Crochet Masterpiece Promotional Flyer" loading="lazy" />
+            </div>
+
+            <div class="showcase-card-footer">
+              <p class="flyer-description">
+                Discover Crochet Masterpiece — beautiful handmade crochet creations crafted with care and creativity.
+              </p>
+              <button type="button" class="btn btn-primary" id="openFlyerModalBtn">
+                <i class="fa-solid fa-expand"></i>
+                <span>VIEW FLYER FULL SCREEN</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Right Column: Video Card (videob6.mp4) -->
+          <div class="showcase-card reveal" id="video">
+            <div class="showcase-card-header">
+              <span class="showcase-label"><i class="fa-solid fa-film"></i> Watch Our Story</span>
+              <button type="button" class="btn-outline-sm" id="videoFullscreenBtn" aria-label="Watch video in full screen">
+                <i class="fa-solid fa-expand"></i>
+                <span>Full Screen</span>
+              </button>
+            </div>
+
+            
+
+            <div class="video-frame" id="videoFrame">
+              <video id="promoVideo" controls playsinline preload="metadata">
+                <source src="videob6.mp4" type="video/mp4" />
+                Your browser does not support the video tag.
+              </video>
+            </div>
+
+            <div class="showcase-card-footer video-cta">
+              <p>Loved what you saw? Order your handmade creation today!</p>
+              <div class="video-action-buttons">
+                <button type="button" class="btn btn-secondary" id="watchVideoFullscreenBtn">
+                  <i class="fa-solid fa-expand"></i>
+                  <span>WATCH FULL SCREEN</span>
+                </button>
+                <a href="#order" class="btn btn-primary">
+                  <span>ORDER NOW</span>
+                  <i class="fa-solid fa-heart"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== ORDER NOW SECTION ==================== -->
+    <section class="order-section section-padding" id="order">
+      <div class="container">
+        <div class="order-box reveal">
+          <div class="yarn-pattern-overlay" aria-hidden="true"></div>
+          <div class="order-content text-center">
+            <span class="order-badge">
+              <i class="fa-solid fa-circle-check"></i> 24/7 Service Available
+            </span>
+            <h2 class="order-title">Order Your Handmade Crochet Creation</h2>
+            <p class="order-text">
+              Looking for something beautiful, unique and handmade? Contact Crochet Masterpiece and place your order today.
+            </p>
+
+            <a href="https://wa.me/923159202186" target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp-large">
+              <i class="fa-brands fa-whatsapp"></i>
+              <span>ORDER NOW ON WHATSAPP</span>
+            </a>
+
+            <p class="order-phone">
+              WhatsApp: <strong>03159202186</strong>
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== CONTACT / SOCIAL SECTION ==================== -->
+    <section class="contact-section section-padding" id="contact">
+      <div class="container">
+        <div class="contact-card reveal">
+          <div class="contact-brand">
+            <h3>Crochet Masterpiece</h3>
+            <p>Handcrafted with Love, Made to Last</p>
+          </div>
+
+          <div class="contact-links">
+            <a href="https://wa.me/923159202186" target="_blank" rel="noopener noreferrer" class="contact-item">
+              <span class="contact-icon whatsapp-bg"><i class="fa-brands fa-whatsapp"></i></span>
+              <div>
+                <small>WhatsApp</small>
+                <strong>03159202186</strong>
+              </div>
+            </a>
+
+            <a href="https://www.instagram.com/crochet_masterpiece/" target="_blank" rel="noopener noreferrer" class="contact-item">
+              <span class="contact-icon insta-bg"><i class="fa-brands fa-instagram"></i></span>
+              <div>
+                <small>Instagram</small>
+                <strong>@crochet_masterpiece</strong>
+              </div>
+            </a>
+
+            <a href="https://www.facebook.com/profile.php?id=61579353555271" target="_blank" rel="noopener noreferrer" class="contact-item">
+              <span class="contact-icon fb-bg"><i class="fa-brands fa-facebook-f"></i></span>
+              <div>
+                <small>Facebook</small>
+                <strong>Crochet Master Piece</strong>
+              </div>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ==================== PREMIUM FOOTER ==================== -->
+  <footer class="footer">
+    <div class="container footer-content text-center">
+      <div class="footer-brand">
+        <img src="logob6.jpeg" alt="Crochet Masterpiece Logo" class="footer-logo" />
+        <h3 class="footer-title">CROCHET MASTERPIECE</h3>
+        <p class="footer-tagline">Handcrafted with Love, Made to Last</p>
+        <span class="footer-service">24/7 Service Available</span>
+      </div>
+
+      <div class="footer-socials">
+        <a href="https://wa.me/923159202186" target="_blank" rel="noopener noreferrer">
+          <i class="fa-brands fa-whatsapp"></i> WhatsApp: 03159202186
+        </a>
+        <a href="https://www.instagram.com/crochet_masterpiece/" target="_blank" rel="noopener noreferrer">
+          <i class="fa-brands fa-instagram"></i> Instagram: @crochet_masterpiece
+        </a>
+        <a href="https://www.facebook.com/profile.php?id=61579353555271" target="_blank" rel="noopener noreferrer">
+          <i class="fa-brands fa-facebook-f"></i> Facebook: Crochet Master Piece
+        </a>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 Crochet Masterpiece. All Rights Reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== FLOATING WHATSAPP BUTTON ==================== -->
+  <a href="https://wa.me/923159202186" target="_blank" rel="noopener noreferrer" class="floating-whatsapp" aria-label="Chat with us on WhatsApp">
+    <span class="floating-tooltip">Chat with us</span>
+    <i class="fa-brands fa-whatsapp"></i>
+  </a>
+
+  <!-- ==================== FULLSCREEN / LIGHTBOX MODAL (POST, FLYER, COLLECTION, VIDEO) ==================== -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-hidden="true">
+    <div class="lightbox-backdrop" id="lightboxBackdrop"></div>
+    <div class="lightbox-container">
+      <button type="button" class="lightbox-close" id="lightboxClose" aria-label="Close Full Screen View">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+
+      <!-- Image View -->
+      <img src="" alt="Enlarged Crochet Masterpiece View" id="lightboxImg" />
+
+      <!-- Video Fullscreen Modal View (fallback / overlay support) -->
+      <video id="lightboxVideo" controls playsinline style="display: none;"></video>
+
+      <p class="lightbox-caption" id="lightboxCaption"></p>
+    </div>
+  </div>
+
+  <!-- Custom JavaScript -->
+  <script src="b6.js"></script>
+</body>
+</html>
