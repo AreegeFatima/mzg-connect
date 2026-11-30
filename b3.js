@@ -4,7 +4,6 @@
 const WHATSAPP_NUMBER = '923061919029';
 const nav = document.getElementById('navigation');
 const menuButton = document.getElementById('menuButton');
-const backButton = document.getElementById('backButton');
 
 function closeMenu() {
   if (!nav || !menuButton) return;
@@ -12,13 +11,6 @@ function closeMenu() {
   menuButton.setAttribute('aria-expanded', 'false');
   menuButton.setAttribute('aria-label', 'Open navigation menu');
 }
-
-
-// This is a safe in-page "Back to top" control; it never unexpectedly leaves the site.
-backButton?.addEventListener('click', () => {
-  document.getElementById('home')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
-});
-
 
 menuButton?.addEventListener('click', () => {
   if (!nav) return;
