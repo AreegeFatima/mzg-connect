@@ -1,0 +1,656 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="MZG Connect – Digital Muzaffargarh 2.0. Discover local businesses, explore talented entrepreneurs, and connect directly with small businesses in Muzaffargarh, Pakistan.">
+    <meta name="keywords" content="MZG Connect, Digital Muzaffargarh, Muzaffargarh Businesses, Local Directory Pakistan, Small Business Muzaffargarh">
+    <meta name="author" content="MZG Connect">
+    <title>MZG Connect – Digital Muzaffargarh 2.0 | Local Business Directory</title>
+
+    <!-- Google Fonts: Plus Jakarta Sans & Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome 6 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- Custom Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ==========================================
+         NAVIGATION BAR
+    =========================================== -->
+    <header class="navbar" id="navbar">
+        <div class="container nav-container">
+            <!-- Brand Logo & Name -->
+            <a href="#home" class="brand-logo" aria-label="MZG Connect Home">
+                <img src="logo.png" alt="MZG Connect Logo" class="logo-img" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                <div class="logo-fallback" style="display: none;">
+                    <i class="fa-solid fa-network-wired"></i>
+                </div>
+                <div class="brand-text">
+                    <span class="brand-title">MZG Connect</span>
+                    <span class="brand-subtitle">Digital Muzaffargarh 2.0</span>
+                </div>
+            </a>
+
+            <!-- Navigation Links -->
+            <nav class="nav-menu" id="navMenu" aria-label="Primary Navigation">
+                <ul class="nav-list">
+                    <li><a href="#home" class="nav-link active">Home</a></li>
+                    <li><a href="#businesses" class="nav-link">Businesses</a></li>
+                    <li><a href="#why-choose-us" class="nav-link">Why Choose Us</a></li>
+                    <li><a href="#about-us" class="nav-link">About Us</a></li>
+                    <li><a href="#contact-us" class="nav-link">Contact Us</a></li>
+                </ul>
+                <a href="https://wa.me/923017880286?text=Hello%20MZG%20Connect!%20I%20would%20like%20to%20connect%20with%20you." target="_blank" rel="noopener noreferrer" class="btn-nav-whatsapp mobile-only-btn">
+                    <i class="fa-brands fa-whatsapp"></i> Contact Us
+                </a>
+            </nav>
+
+            <!-- Desktop Far-Right WhatsApp CTA & Mobile Toggle -->
+            <div class="nav-actions">
+                <a href="https://wa.me/923017880286?text=Hello%20MZG%20Connect!%20I%20would%20like%20to%20connect%20with%20you." target="_blank" rel="noopener noreferrer" class="btn-nav-whatsapp desktop-only-btn" aria-label="Contact MZG Connect on WhatsApp">
+                    <i class="fa-brands fa-whatsapp"></i>
+                    <span>Contact Us</span>
+                </a>
+                <button class="hamburger" id="hamburgerBtn" aria-label="Toggle Menu" aria-expanded="false">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- ==========================================
+         HERO SECTION – HOME
+    =========================================== -->
+    <section id="home" class="hero-section">
+        <!-- Hero Video (team animation) -->
+        <div class="hero-media">
+            <video autoplay muted loop playsinline preload="auto" poster="poster.jpg" class="hero-video"
+                   aria-label="The MZG Connect team: website developer, graphic designer, UI and UX expert and QA specialist">
+                <source src="hero.mp4" type="video/mp4">
+            </video>
+        </div>
+
+        <!-- Hero Content -->
+        <div class="container hero-content">
+            <span class="hero-kicker">DIGITAL MUZAFFARGARH 2.0</span>
+            <h1 class="hero-title">Discover Local Businesses. Connect. Grow.</h1>
+            <p class="hero-description">
+                Your local digital marketplace! Explore talented entrepreneurs, discover unique products and services, and support the growing business community of Muzaffargarh.
+            </p>
+            <div class="hero-buttons">
+                <a href="#businesses" class="btn btn-primary">
+                    <i class="fa-solid fa-store"></i> Explore Businesses
+                </a>
+                <a href="#contact-us" class="btn btn-accent">
+                    <i class="fa-solid fa-rocket"></i> Register Your Business
+                </a>
+            </div>
+        </div>
+
+        <!-- Sound on/off (video has audio; browsers only autoplay muted) -->
+        <button type="button" class="hero-sound" id="heroSoundBtn" aria-pressed="false" aria-label="Turn video sound on">
+            <i class="fa-solid fa-volume-xmark"></i>
+        </button>
+    </section>
+
+    <!-- ==========================================
+         BUSINESSES SECTION
+    =========================================== -->
+    <section id="businesses" class="section businesses-section">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-badge">Local Directory</span>
+                <h2 class="section-title">Explore Local Businesses</h2>
+                <p class="section-subtitle">Discover amazing products and services offered by talented local entrepreneurs in Muzaffargarh.</p>
+            </div>
+
+            <!-- Functional Real-Time Search Bar -->
+            <div class="search-wrapper reveal">
+                <div class="search-box">
+                    <i class="fa-solid fa-magnifying-glass search-icon" aria-hidden="true"></i>
+                    <input 
+                        type="text" 
+                        id="businessSearchInput" 
+                        class="search-input" 
+                        placeholder="Search by business name or category (e.g., Baking, Clothing, Construction)..." 
+                        aria-label="Search businesses by name or category"
+                        autocomplete="off"
+                    >
+                    <button type="button" id="clearSearchBtn" class="clear-search-btn" aria-label="Clear search" title="Clear search">
+                        <i class="fa-solid fa-xmark"></i>
+                    </button>
+                </div>
+                <div class="search-meta">
+                    <span id="resultsCount">Showing all 10 local businesses</span>
+                </div>
+            </div>
+
+            <!-- No Results Friendly Message -->
+            <div id="noResultsMessage" class="no-results hidden" role="status">
+                <div class="no-results-icon">
+                    <i class="fa-solid fa-store-slash"></i>
+                </div>
+                <h3>No matching businesses found</h3>
+                <p>We couldn't find any business matching "<span id="searchTermDisplay"></span>". Try searching for another keyword or category.</p>
+                <button type="button" id="resetSearchBtn" class="btn btn-primary">Show All Businesses</button>
+            </div>
+
+            <!-- Responsive Business Grid (10 Businesses) -->
+            <div class="business-grid" id="businessGrid">
+
+                <!-- BUSINESS 01: Mustafai Store -->
+                <article class="business-card reveal" data-name="Mustafai Store" data-category="Clothing & Jewelry">
+                    <div class="card-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1610030469983-98e550d6193c?auto=format&fit=crop&w=800&q=80" alt="Mustafai Store - Eastern Clothing & Jewelry" loading="lazy">
+                        <span class="category-badge">Clothing &amp; Jewelry</span>
+                    </div>
+                    <div class="card-body">
+                        <h3 class="business-name">Mustafai Store</h3>
+                        <p class="business-desc">Explore beautiful Eastern clothing collections and stylish jewelry at affordable prices.</p>
+                        <div class="card-actions">
+                            <a href="b1.html" class="btn-visit">Visit Page</a>
+                            <a href="https://wa.me/923017880286?text=Hello!%20I%20discovered%20your%20business%20through%20MZG%20Connect.%20I%20would%20like%20to%20know%20more%20about%20your%20products%20and%20services." target="_blank" rel="noopener noreferrer" class="btn-card-whatsapp" aria-label="Chat with Mustafai Store on WhatsApp" title="Chat on WhatsApp (03017880286)">
+                                <i class="fa-brands fa-whatsapp"></i>
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- BUSINESS 02: Kids Fitt -->
+                <article class="business-card reveal" data-name="Kids Fitt" data-category="Hand Embroidered Dresses">
+                    <div class="card-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1518831959646-742c3a14ebf7?auto=format&fit=crop&w=800&q=80" alt="Kids Fitt - Hand Embroidered Dresses" loading="lazy">
+                        <span class="category-badge">Hand Embroidered Dresses</span>
+                    </div>
+                    <div class="card-body">
+                        <h3 class="business-name">Kids Fitt</h3>
+                        <p class="business-desc">Discover beautiful kidswear featuring elegant hand-embroidered designs and creative details.</p>
+                        <div class="card-actions">
+                            <a href="b2.html" class="btn-visit">Visit Page</a>
+                            <a href="https://wa.me/923145103115?text=Hello!%20I%20discovered%20your%20business%20through%20MZG%20Connect.%20I%20would%20like%20to%20know%20more%20about%20your%20products%20and%20services." target="_blank" rel="noopener noreferrer" class="btn-card-whatsapp" aria-label="Chat with Kids Fitt on WhatsApp" title="Chat on WhatsApp (03145103115)">
+                                <i class="fa-brands fa-whatsapp"></i>
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- BUSINESS 03: Alizay Baking -->
+                <article class="business-card reveal" data-name="Alizay Baking" data-category="Home Baker">
+                    <div class="card-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=800&q=80" alt="Alizay Baking - Home Baker" loading="lazy">
+                        <span class="category-badge">Home Baker</span>
+                    </div>
+                    <div class="card-body">
+                        <h3 class="business-name">Alizay Baking</h3>
+                        <p class="business-desc">Discover delicious homemade baking creations prepared with care and creativity.</p>
+                        <div class="card-actions">
+                            <a href="b3.html" class="btn-visit">Visit Page</a>
+                            <a href="https://wa.me/923061919029?text=Hello!%20I%20discovered%20your%20business%20through%20MZG%20Connect.%20I%20would%20like%20to%20know%20more%20about%20your%20products%20and%20services." target="_blank" rel="noopener noreferrer" class="btn-card-whatsapp" aria-label="Chat with Alizay Baking on WhatsApp" title="Chat on WhatsApp (03061919029)">
+                                <i class="fa-brands fa-whatsapp"></i>
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- BUSINESS 04: Makeup by Miss Khan -->
+                <article class="business-card reveal" data-name="Makeup by Miss Khan" data-category="Makeup & Beauty">
+                    <div class="card-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?auto=format&fit=crop&w=800&q=80" alt="Makeup by Miss Khan - Makeup & Beauty" loading="lazy">
+                        <span class="category-badge">Makeup &amp; Beauty</span>
+                    </div>
+                    <div class="card-body">
+                        <h3 class="business-name">Makeup by Miss Khan</h3>
+                        <p class="business-desc">Explore professional makeup and beauty services for your special occasions.</p>
+                        <div class="card-actions">
+                            <a href="b4.html" class="btn-visit">Visit Page</a>
+                            <a href="https://wa.me/923026473236?text=Hello!%20I%20discovered%20your%20business%20through%20MZG%20Connect.%20I%20would%20like%20to%20know%20more%20about%20your%20products%20and%20services." target="_blank" rel="noopener noreferrer" class="btn-card-whatsapp" aria-label="Chat with Makeup by Miss Khan on WhatsApp" title="Chat on WhatsApp (03026473236)">
+                                <i class="fa-brands fa-whatsapp"></i>
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- BUSINESS 05: ALINAY COLLECTION -->
+                <article class="business-card reveal" data-name="ALINAY COLLECTION" data-category="Wholesale Online Shopping Store">
+                    <div class="card-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=800&q=80" alt="ALINAY COLLECTION - Wholesale Online Shopping Store" loading="lazy">
+                        <span class="category-badge">Wholesale Online Shopping Store</span>
+                    </div>
+                    <div class="card-body">
+                        <h3 class="business-name">ALINAY COLLECTION</h3>
+                        <p class="business-desc">Explore wholesale shopping opportunities and a variety of products online.</p>
+                        <div class="card-actions">
+                            <a href="b5.html" class="btn-visit">Visit Page</a>
+                            <a href="https://wa.me/923175851568?text=Hello!%20I%20discovered%20your%20business%20through%20MZG%20Connect.%20I%20would%20like%20to%20know%20more%20about%20your%20products%20and%20services." target="_blank" rel="noopener noreferrer" class="btn-card-whatsapp" aria-label="Chat with ALINAY COLLECTION on WhatsApp" title="Chat on WhatsApp (03175851568)">
+                                <i class="fa-brands fa-whatsapp"></i>
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- BUSINESS 06: Crochet Masterpiece -->
+                <article class="business-card reveal" data-name="Crochet Masterpiece" data-category="Handicrafts & DIY">
+                    <div class="card-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1584992236310-6edddc08acff?auto=format&fit=crop&w=800&q=80" alt="Crochet Masterpiece - Handmade crochet and yarn" loading="lazy">
+                        <span class="category-badge">Handicrafts &amp; DIY</span>
+                    </div>
+                    <div class="card-body">
+                        <h3 class="business-name">Crochet Masterpiece</h3>
+                        <p class="business-desc">Discover creative handmade crochet products and unique craft designs.</p>
+                        <div class="card-actions">
+                            <a href="b6.html" class="btn-visit">Visit Page</a>
+                            <a href="https://wa.me/923159202186?text=Hello!%20I%20discovered%20your%20business%20through%20MZG%20Connect.%20I%20would%20like%20to%20know%20more%20about%20your%20products%20and%20services." target="_blank" rel="noopener noreferrer" class="btn-card-whatsapp" aria-label="Chat with Crochet Masterpiece on WhatsApp" title="Chat on WhatsApp (03159202186)">
+                                <i class="fa-brands fa-whatsapp"></i>
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- BUSINESS 07: Al Zafar Construction -->
+                <article class="business-card reveal" data-name="Al Zafar Construction" data-category="House Construction & Renovation">
+                    <div class="card-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=800&q=80" alt="Al Zafar Construction - House Construction & Renovation" loading="lazy">
+                        <span class="category-badge">House Construction &amp; Renovation</span>
+                    </div>
+                    <div class="card-body">
+                        <h3 class="business-name">Al Zafar Construction</h3>
+                        <p class="business-desc">Explore construction and renovation services for your residential projects.</p>
+                        <div class="card-actions">
+                            <a href="b7.html" class="btn-visit">Visit Page</a>
+                            <a href="https://wa.me/923006860420?text=Hello!%20I%20discovered%20your%20business%20through%20MZG%20Connect.%20I%20would%20like%20to%20know%20more%20about%20your%20products%20and%20services." target="_blank" rel="noopener noreferrer" class="btn-card-whatsapp" aria-label="Chat with Al Zafar Construction on WhatsApp" title="Chat on WhatsApp (03006860420)">
+                                <i class="fa-brands fa-whatsapp"></i>
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- BUSINESS 08: Areege Multiverse -->
+                <article class="business-card reveal" data-name="Areege Multiverse" data-category="Fine Arts">
+                    <div class="card-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1513364776144-60967b0f800f?auto=format&fit=crop&w=800&q=80" alt="Areege Multiverse - Fine Arts" loading="lazy">
+                        <span class="category-badge">Fine Arts</span>
+                    </div>
+                    <div class="card-body">
+                        <h3 class="business-name">Areege Multiverse</h3>
+                        <p class="business-desc">Explore artistic creativity, fine arts, and unique visual creations.</p>
+                        <div class="card-actions">
+                            <a href="b8.html" class="btn-visit">Visit Page</a>
+                            <a href="https://wa.me/923017880286?text=Hello!%20I%20discovered%20your%20business%20through%20MZG%20Connect.%20I%20would%20like%20to%20know%20more%20about%20your%20products%20and%20services." target="_blank" rel="noopener noreferrer" class="btn-card-whatsapp" aria-label="Chat with Areege Multiverse on WhatsApp" title="Chat on WhatsApp (03017880286)">
+                                <i class="fa-brands fa-whatsapp"></i>
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- BUSINESS 09: N.S Enterprise -->
+                <article class="business-card reveal" data-name="N.S Enterprise" data-category="Household Products">
+                    <div class="card-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1600857062241-98e5dba7f214?auto=format&fit=crop&w=800&q=80" alt="N.S Enterprise - Handmade soaps and household products" loading="lazy">
+                        <span class="category-badge">Household Products</span>
+                    </div>
+                    <div class="card-body">
+                        <h3 class="business-name">N.S Enterprise</h3>
+                        <p class="business-desc">Discover household products designed for everyday use and convenience.</p>
+                        <div class="card-actions">
+                            <a href="b9.html" class="btn-visit">Visit Page</a>
+                            <a href="https://wa.me/923208369595?text=Hello!%20I%20discovered%20your%20business%20through%20MZG%20Connect.%20I%20would%20like%20to%20know%20more%20about%20your%20products%20and%20services." target="_blank" rel="noopener noreferrer" class="btn-card-whatsapp" aria-label="Chat with N.S Enterprise on WhatsApp" title="Chat on WhatsApp (03208369595)">
+                                <i class="fa-brands fa-whatsapp"></i>
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- BUSINESS 10: Dreamy Gift Studio -->
+                <article class="business-card reveal" data-name="Dreamy Gift Studio" data-category="Customized Gifts">
+                    <div class="card-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1549465220-1a8b9238cd48?auto=format&fit=crop&w=800&q=80" alt="Dreamy Gift Studio - Customized Gifts" loading="lazy">
+                        <span class="category-badge">Customized Gifts</span>
+                    </div>
+                    <div class="card-body">
+                        <h3 class="business-name">Dreamy Gift Studio</h3>
+                        <p class="business-desc">Explore personalized gifts and creative customized surprises for your loved ones.</p>
+                        <div class="card-actions">
+                            <a href="b10.html" class="btn-visit">Visit Page</a>
+                            <a href="https://wa.me/923336861680?text=Hello!%20I%20discovered%20your%20business%20through%20MZG%20Connect.%20I%20would%20like%20to%20know%20more%20about%20your%20products%20and%20services." target="_blank" rel="noopener noreferrer" class="btn-card-whatsapp" aria-label="Chat with Dreamy Gift Studio on WhatsApp" title="Chat on WhatsApp (03336861680)">
+                                <i class="fa-brands fa-whatsapp"></i>
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================
+         WHY CHOOSE US SECTION
+    =========================================== -->
+    <section id="why-choose-us" class="section why-section">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-badge">Platform Advantages</span>
+                <h2 class="section-title">Why Choose MZG Connect?</h2>
+                <p class="section-subtitle">Bringing Muzaffargarh's local businesses closer to the digital world.</p>
+            </div>
+
+            <div class="features-grid">
+                <!-- Feature 1 -->
+                <div class="feature-card reveal">
+                    <div class="feature-icon">
+                        <i class="fa-solid fa-compass"></i>
+                    </div>
+                    <h3>Discover Local Businesses</h3>
+                    <p>Find local shops, services, and talented entrepreneurs in one convenient digital platform.</p>
+                </div>
+
+                <!-- Feature 2 -->
+                <div class="feature-card reveal">
+                    <div class="feature-icon">
+                        <i class="fa-brands fa-whatsapp"></i>
+                    </div>
+                    <h3>Easy Communication</h3>
+                    <p>Connect directly with business owners through WhatsApp.</p>
+                </div>
+
+                <!-- Feature 3 -->
+                <div class="feature-card reveal">
+                    <div class="feature-icon">
+                        <i class="fa-solid fa-hand-holding-heart"></i>
+                    </div>
+                    <h3>Support Local Entrepreneurs</h3>
+                    <p>Help small businesses grow by giving them more online visibility.</p>
+                </div>
+
+                <!-- Feature 4 -->
+                <div class="feature-card reveal">
+                    <div class="feature-icon">
+                        <i class="fa-solid fa-layer-group"></i>
+                    </div>
+                    <h3>One Platform, Multiple Opportunities</h3>
+                    <p>Explore different categories and discover products and services without visiting multiple markets.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================
+         ABOUT US SECTION
+    =========================================== -->
+    <section id="about-us" class="section about-section">
+        <div class="container">
+            <div class="about-grid">
+                <!-- Visual / Team & Digital Business Illustration -->
+                <div class="about-visual reveal">
+                    <div class="about-image-frame">
+                        <img src="https://images.unsplash.com/photo-1556761175-5973dc0f32e7?auto=format&fit=crop&w=900&q=80" alt="Digital Entrepreneurship and Local Business Collaboration in Muzaffargarh" loading="lazy">
+                        <div class="about-floating-badge">
+                            <div class="badge-icon">
+                                <i class="fa-solid fa-city"></i>
+                            </div>
+                            <div class="badge-info">
+                                <strong>Digital Muzaffargarh 2.0</strong>
+                                <span>Empowering Local Commerce</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- About Text Content -->
+                <div class="about-content reveal">
+                    <span class="section-badge">About MZG Connect</span>
+                    <h2 class="about-heading">Empowering Local Businesses Through Digital Innovation.</h2>
+                    <p>
+                        MZG Connect – Digital Muzaffargarh 2.0 is a digital platform created to help small businesses in Muzaffargarh establish their online presence.
+                    </p>
+                    <p>
+                        Many local entrepreneurs, including home bakers, boutiques, tailors, beauty professionals, handicraft creators, and service providers, depend mainly on word of mouth and WhatsApp to reach customers.
+                    </p>
+                    <p>
+                        MZG Connect brings these businesses together on one platform, making it easier for customers to discover their services, explore their products, and contact them directly.
+                    </p>
+                    <p>
+                        Our goal is to promote local entrepreneurship, encourage digital growth, and create new opportunities for the business community of Muzaffargarh.
+                    </p>
+                    <div class="about-cta">
+                        <a href="#businesses" class="btn btn-primary">
+                            Explore Our Businesses <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================
+         CONTACT US SECTION
+    =========================================== -->
+    <section id="contact-us" class="section contact-section">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-badge">Get In Touch</span>
+                <h2 class="section-title">Let's Connect</h2>
+                <p class="section-subtitle">Have a business to promote or want to learn more about MZG Connect? We'd love to hear from you.</p>
+            </div>
+
+            <div class="contact-grid">
+                <!-- Contact Form with Validation & Direct WhatsApp Submission -->
+                <div class="contact-form-card reveal">
+                    <form id="contactForm" novalidate>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="fullName">Full Name <span class="required">*</span></label>
+                                <input type="text" id="fullName" name="fullName" placeholder="Enter your full name" required>
+                                <small class="error-msg" id="fullNameError"></small>
+                            </div>
+                            <div class="form-group">
+                                <label for="emailAddress">Email Address <span class="required">*</span></label>
+                                <input type="email" id="emailAddress" name="emailAddress" placeholder="you@example.com" required>
+                                <small class="error-msg" id="emailError"></small>
+                            </div>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="phoneNumber">Phone Number <span class="required">*</span></label>
+                                <input type="tel" id="phoneNumber" name="phoneNumber" placeholder="03XX-XXXXXXX" required>
+                                <small class="error-msg" id="phoneError"></small>
+                            </div>
+                            <div class="form-group">
+                                <label for="subject">Subject <span class="required">*</span></label>
+                                <input type="text" id="subject" name="subject" placeholder="e.g., Register My Business / Inquiry" required>
+                                <small class="error-msg" id="subjectError"></small>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">Message <span class="required">*</span></label>
+                            <textarea id="message" name="message" rows="4" placeholder="Tell us about your business or inquiry..." required></textarea>
+                            <small class="error-msg" id="messageError"></small>
+                        </div>
+
+                        <p class="form-disclaimer">
+                            <i class="fa-solid fa-circle-info"></i> Static front-end directory: Submitting this form formats your inquiry and opens WhatsApp directly to send to MZG Connect (no external server storage).
+                        </p>
+
+                        <button type="submit" class="btn btn-accent btn-submit">
+                            <i class="fa-brands fa-whatsapp"></i> Send via WhatsApp
+                        </button>
+
+                        <div id="formFeedback" class="form-feedback hidden" role="alert"></div>
+                    </form>
+                </div>
+
+                <!-- Direct WhatsApp Contact Card -->
+                <div class="contact-info-wrapper reveal">
+                    <div class="whatsapp-direct-card">
+                        <div class="wa-card-header">
+                            <div class="wa-icon-circle">
+                                <i class="fa-brands fa-whatsapp"></i>
+                            </div>
+                            <span class="wa-badge">Direct Support</span>
+                        </div>
+                        <h3>MZG Connect</h3>
+                        <p class="wa-subtitle">Digital Muzaffargarh 2.0</p>
+                        <p class="wa-description">
+                            Want to list your local business in our Muzaffargarh directory or have questions about how the platform works? Reach out to us directly on WhatsApp.
+                        </p>
+                        <div class="wa-details">
+                            <div class="wa-detail-item">
+                                <i class="fa-solid fa-phone"></i>
+                                <span>WhatsApp: <strong>03017880286</strong></span>
+                            </div>
+                            <div class="wa-detail-item">
+                                <i class="fa-solid fa-location-dot"></i>
+                                <span>Location: <strong>Muzaffargarh, Punjab, Pakistan</strong></span>
+                            </div>
+                        </div>
+                        <a href="https://wa.me/923017880286?text=Hello%20MZG%20Connect!%20I%20would%20like%20to%20inquire%20about%20registering%20a%20business%20on%20Digital%20Muzaffargarh%202.0." target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp-solid">
+                            <i class="fa-brands fa-whatsapp"></i> Chat on WhatsApp
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================
+         FOOTER SECTION
+    =========================================== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <!-- Brand Info -->
+                <div class="footer-col footer-brand">
+                    <a href="#home" class="footer-logo">
+                        <img src="logo.png" alt="MZG Connect Logo" class="footer-logo-img" onerror="this.style.display='none';">
+                        <div>
+                            <span class="footer-brand-name">MZG Connect</span>
+                            <span class="footer-brand-sub">Digital Muzaffargarh 2.0</span>
+                        </div>
+                    </a>
+                    <p class="footer-tagline">Connecting Local Businesses with Digital Opportunities.</p>
+                </div>
+
+                <!-- Quick Links -->
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#businesses">Businesses</a></li>
+                        <li><a href="#why-choose-us">Why Choose Us</a></li>
+                        <li><a href="#about-us">About Us</a></li>
+                        <li><a href="#contact-us">Contact Us</a></li>
+                    </ul>
+                </div>
+
+                <!-- Business Categories -->
+                <div class="footer-col">
+                    <h4>Business Categories</h4>
+                    <ul class="footer-links footer-categories">
+                        <li><a href="#businesses" data-filter="Clothing">Clothing &amp; Fashion</a></li>
+                        <li><a href="#businesses" data-filter="Baker">Food &amp; Baking</a></li>
+                        <li><a href="#businesses" data-filter="Makeup">Makeup &amp; Beauty</a></li>
+                        <li><a href="#businesses" data-filter="Handicrafts">Handicrafts</a></li>
+                        <li><a href="#businesses" data-filter="Construction">Construction</a></li>
+                        <li><a href="#businesses" data-filter="Household">Household Products</a></li>
+                        <li><a href="#businesses" data-filter="Gifts">Customized Gifts</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact Info -->
+                <div class="footer-col">
+                    <h4>Contact</h4>
+                    <ul class="footer-contact">
+                        <li>
+                            <i class="fa-brands fa-whatsapp"></i>
+                            <a href="https://wa.me/923017880286" target="_blank" rel="noopener noreferrer">WhatsApp: 03017880286</a>
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-location-dot"></i>
+                            <span>Location: Muzaffargarh, Pakistan</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 MZG Connect. All Rights Reserved.</p>
+                <p class="footer-bottom-tag">Connecting Local Businesses with Digital Opportunities.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to top (bottom-left) -->
+    <button type="button" class="back-to-top" id="backToTopBtn" aria-label="Back to top" title="Back to top">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <!-- ==========================================
+         FLOATING INTERACTIVE CHATBOT
+    =========================================== -->
+    <div class="chatbot-wrapper" id="chatbotWrapper">
+        <!-- Chat Window -->
+        <div class="chatbot-window" id="chatbotWindow" aria-hidden="true">
+            <div class="chatbot-header">
+                <div class="chatbot-header-info">
+                    <div class="chatbot-avatar">
+                        <i class="fa-solid fa-headset"></i>
+                    </div>
+                    <div>
+                        <h4>MZG Connect Assistant</h4>
+                        <span class="chatbot-status"><span class="status-dot"></span> Online</span>
+                    </div>
+                </div>
+                <button type="button" class="chatbot-close" id="chatbotCloseBtn" aria-label="Close Chat">
+                    <i class="fa-solid fa-xmark"></i>
+                </button>
+            </div>
+
+            <div class="chatbot-messages" id="chatbotMessages">
+                <!-- Initial Welcome Message -->
+                <div class="chat-msg bot-msg">
+                    <p>Assalam-o-Alaikum! Welcome to MZG Connect. How can we help you today?</p>
+                </div>
+
+                <!-- Quick Reply Options -->
+                <div class="quick-replies" id="quickReplies">
+                    <button type="button" class="quick-reply-btn" data-action="explore">Explore Businesses</button>
+                    <button type="button" class="quick-reply-btn" data-action="find">Find a Business</button>
+                    <button type="button" class="quick-reply-btn" data-action="contact">Contact MZG Connect</button>
+                    <button type="button" class="quick-reply-btn" data-action="register">Register My Business</button>
+                </div>
+            </div>
+
+            <form class="chatbot-input-area" id="chatbotForm">
+                <input 
+                    type="text" 
+                    id="chatbotInput" 
+                    placeholder="Type a business name, category, or question..." 
+                    aria-label="Type your message"
+                    autocomplete="off"
+                >
+                <button type="submit" class="chatbot-send-btn" aria-label="Send message">
+                    <i class="fa-solid fa-paper-plane"></i>
+                </button>
+            </form>
+        </div>
+
+        <!-- Floating Circular Chat Toggle Button -->
+        <button type="button" class="chatbot-toggle" id="chatbotToggleBtn" aria-label="Open MZG Connect Chat Assistant">
+            <i class="fa-solid fa-comments" id="chatToggleIcon"></i>
+        </button>
+    </div>
+
+    <!-- Custom Vanilla JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
