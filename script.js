@@ -449,3 +449,63 @@ document.addEventListener('DOMContentLoaded', () => {
         }
     }
 });
+
+/* ==========================================================================
+   CUTE EXTRAS: stagger, floating bubbles, click sparkles, scroll progress
+========================================================================== */
+(function () {
+    const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+    // 1. Cards pop in one after another (3 per row on desktop)
+    document.querySelectorAll('.business-grid .reveal, .features-grid .reveal').forEach((el, i) => {
+        el.style.setProperty('--d', (i % 4) * 0.12 + 's');
+    });
+
+    // 2. Scroll progress bar
+    const bar = document.createElement('div');
+    bar.className = 'scroll-progress';
+    bar.setAttribute('aria-hidden', 'true');
+    document.body.appendChild(bar);
+    const updateBar = () => {
+        const max = document.documentElement.scrollHeight - innerHeight;
+        bar.style.transform = `scaleX(${max > 0 ? Math.min(scrollY / max, 1) : 0})`;
+    };
+    addEventListener('scroll', updateBar, { passive: true });
+    updateBar();
+
+    if (reduce) return;
+
+    // 3. Floating bubbles in the hero
+    const hero = document.getElementById('home');
+    if (hero) {
+        const colours = ['rgba(118,171,174,.45)', 'rgba(255,87,34,.32)', 'rgba(48,56,65,.18)'];
+        for (let i = 0; i < 12; i++) {
+            const b = document.createElement('span');
+            const size = 8 + Math.random() * 20;
+            b.className = 'bubble';
+            b.setAttribute('aria-hidden', 'true');
+            b.style.cssText =
+                `width:${size}px;height:${size}px;left:${Math.random() * 60}%;` +
+                `background:${colours[i % 3]};animation-duration:${9 + Math.random() * 9}s;` +
+                `animation-delay:${-Math.random() * 12}s`;
+            hero.appendChild(b);
+        }
+    }
+
+    // 4. Sparkle burst when a button is clicked
+    const glyphs = ['✦', '♥', '★', '✿'];
+    const tints = ['#FF5722', '#76ABAE', '#303841'];
+    document.addEventListener('click', (e) => {
+        if (!e.target.closest('.btn, .btn-visit, .btn-card-whatsapp, .quick-reply-btn, .btn-nav-whatsapp, .chatbot-toggle')) return;
+        for (let i = 0; i < 8; i++) {
+            const s = document.createElement('span');
+            const angle = (Math.PI * 2 * i) / 8, dist = 34 + Math.random() * 30;
+            s.className = 'spark';
+            s.textContent = glyphs[i % glyphs.length];
+            s.style.cssText = `left:${e.clientX}px;top:${e.clientY}px;color:${tints[i % 3]};` +
+                `--dx:${Math.cos(angle) * dist}px;--dy:${Math.sin(angle) * dist}px`;
+            document.body.appendChild(s);
+            setTimeout(() => s.remove(), 800);
+        }
+    });
+})();
