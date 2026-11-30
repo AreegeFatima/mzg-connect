@@ -1,31 +1,54 @@
 /* =========================================================
-   DREAMY GIFT STUDIO — INTERACTIVE FUNCTIONALITY (b7.js)
+   DREAMY GIFT STUDIO — INTERACTIVE FUNCTIONALITY (b10.js)
    ========================================================= */
 
 document.addEventListener('DOMContentLoaded', () => {
   /* ---------------------------------------------------------
-     1. MOBILE NAVIGATION MENU
+     1. MOBILE NAVIGATION (BURGER MENU)
      --------------------------------------------------------- */
   const mobileMenuBtn = document.getElementById('mobileMenuBtn');
   const navMenu = document.getElementById('navMenu');
   const navLinks = document.querySelectorAll('.nav-link');
 
+  function setMenuState(isOpen) {
+    if (!mobileMenuBtn || !navMenu) return;
+    navMenu.classList.toggle('open', isOpen);
+    mobileMenuBtn.setAttribute('aria-expanded', String(isOpen));
+    mobileMenuBtn.innerHTML = isOpen
+      ? '<i class="fa-solid fa-xmark"></i>'
+      : '<i class="fa-solid fa-bars"></i>';
+  }
+
   if (mobileMenuBtn && navMenu) {
-    mobileMenuBtn.addEventListener('click', () => {
-      const isOpen = navMenu.classList.toggle('open');
-      mobileMenuBtn.setAttribute('aria-expanded', String(isOpen));
-      mobileMenuBtn.innerHTML = isOpen
-        ? '<i class="fa-solid fa-xmark"></i>'
-        : '<i class="fa-solid fa-bars"></i>';
+    mobileMenuBtn.addEventListener('click', (e) => {
+      e.stopPropagation();
+      const willOpen = !navMenu.classList.contains('open');
+      setMenuState(willOpen);
     });
 
-    // Close mobile menu when a link is clicked
+    // Close mobile menu when any navigation link is clicked
     navLinks.forEach((link) => {
       link.addEventListener('click', () => {
-        navMenu.classList.remove('open');
-        mobileMenuBtn.setAttribute('aria-expanded', 'false');
-        mobileMenuBtn.innerHTML = '<i class="fa-solid fa-bars"></i>';
+        setMenuState(false);
       });
+    });
+
+    // Close mobile menu when clicking outside header
+    document.addEventListener('click', (e) => {
+      if (
+        navMenu.classList.contains('open') &&
+        !navMenu.contains(e.target) &&
+        !mobileMenuBtn.contains(e.target)
+      ) {
+        setMenuState(false);
+      }
+    });
+
+    // Reset menu state if resized back to desktop width
+    window.addEventListener('resize', () => {
+      if (window.innerWidth > 860 && navMenu.classList.contains('open')) {
+        setMenuState(false);
+      }
     });
   }
 
@@ -129,10 +152,15 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }
 
-  // ESC Key to Close
+  // ESC Key to Close Lightbox or Mobile Menu
   document.addEventListener('keydown', (e) => {
-    if (e.key === 'Escape' && lightboxModal && lightboxModal.classList.contains('open')) {
-      closeLightbox();
+    if (e.key === 'Escape') {
+      if (lightboxModal && lightboxModal.classList.contains('open')) {
+        closeLightbox();
+      }
+      if (navMenu && navMenu.classList.contains('open')) {
+        setMenuState(false);
+      }
     }
   });
 

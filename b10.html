@@ -14,8 +14,8 @@
   <!-- Font Awesome Icons -->
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
 
-  <!-- Custom Stylesheet -->
-  <link rel="stylesheet" href="b7.css" />
+  <!-- Linked to b10.css -->
+  <link rel="stylesheet" href="b10.css" />
 </head>
 <body>
 
@@ -34,19 +34,29 @@
         </a>
       </div>
 
-      <button class="mobile-menu-toggle" id="mobileMenuBtn" aria-label="Toggle navigation menu" aria-expanded="false">
-        <i class="fa-solid fa-bars"></i>
-      </button>
-
+      <!-- Navigation Links (Collapses into Burger Menu on Mobile) -->
       <nav class="nav-links" id="navMenu" aria-label="Primary Navigation">
         <a href="#about" class="nav-link">About Us</a>
         <a href="#collection" class="nav-link">Collection</a>
         <a href="#flyer-video" class="nav-link">Flyer &amp; Video</a>
         <a href="#order" class="nav-link">Order Now</a>
-        <a href="https://wa.me/923336861680" target="_blank" rel="noopener noreferrer" class="nav-whatsapp-btn">
-          <i class="fa-brands fa-whatsapp"></i> WhatsApp
+        <a href="#contact" class="nav-link">Contact</a>
+        <a href="https://wa.me/923336861680" target="_blank" rel="noopener noreferrer" class="mobile-drawer-whatsapp">
+          <i class="fa-brands fa-whatsapp"></i> Chat on WhatsApp
         </a>
       </nav>
+
+      <!-- Always Visible Actions: WhatsApp Button + Mobile Burger Button -->
+      <div class="nav-actions">
+        <a href="https://wa.me/923336861680" target="_blank" rel="noopener noreferrer" class="nav-whatsapp-btn" aria-label="Chat on WhatsApp">
+          <i class="fa-brands fa-whatsapp"></i>
+          <span class="wa-btn-text">WhatsApp</span>
+        </a>
+
+        <button type="button" class="mobile-menu-toggle" id="mobileMenuBtn" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="navMenu">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
     </div>
   </header>
 
@@ -382,7 +392,7 @@
     </div>
   </div>
 
-  <!-- Custom JavaScript -->
-  <script src="b7.js"></script>
+  <!-- Linked to b10.js -->
+  <script src="b10.js"></script>
 </body>
 </html>
