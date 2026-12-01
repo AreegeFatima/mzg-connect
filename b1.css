@@ -954,6 +954,10 @@ section {
 }
 
 @media (max-width: 820px) {
+  .header-wa-btn {
+    display: none;
+  }
+
   .menu-toggle {
     display: flex;
   }
@@ -998,6 +1002,10 @@ section {
     padding: 14px 4% 16px;
     background-color: var(--bg-page);
   }
+
+  .mobile-nav-cta .btn-wa {
+    color: #ffffff;
+  }
 }
 
 @media (max-width: 580px) {
@@ -1030,11 +1038,6 @@ section {
 
   .brand-sub {
     display: none;
-  }
-
-  .header-wa-btn {
-    padding: 7px 12px;
-    font-size: 0.8rem;
   }
 
   .menu-toggle {
@@ -1080,10 +1083,5 @@ section {
 
   .brand-name {
     font-size: 1.05rem;
-  }
-
-  .header-wa-btn {
-    padding: 6px 10px;
-    font-size: 0.76rem;
   }
 }
